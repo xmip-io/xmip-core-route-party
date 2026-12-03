@@ -56,6 +56,10 @@ impl Source for PartySource {
         };
         Ok(Box::new(Key(key)))
     }
+
+    fn holds_whole(&self) -> Option<&'static str> {
+        None
+    }
 }
 
 /// The context key a party is promoted under.
