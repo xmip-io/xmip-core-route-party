@@ -3,7 +3,7 @@ name = "xmip-core-route-party"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
-repository = "https://github.com/IlleNilsson/xmip-core-route-party"
+repository = "https://github.com/xmip-io/xmip-core-route-party"
 description = "Party route technology: `party:sender` and `party:receiver` read who sent the Message and who will receive it, from the context keys the runtime promotes identity under. A xmip-core-route technology."
 publish.workspace = true
 
